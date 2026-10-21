@@ -33,7 +33,7 @@ Einfach die Datei **`start_tester.bat`** doppelklicken.
    - Liest optional auch das Temperatur-Register `0x0102` (in 0.1 °C) aus.
 
 4. **Zwei Betriebsmodi:**
-   - **Modbus-RTU (RS485 Direkt):** Wenn der Sensor direkt über einen USB-zu-RS485-Dongle am PC angeschlossen ist (Standard: 115200 Baud, Adresse 1, Register `0x0101`).
+   - **Modbus-RTU (RS485 Direkt):** Wenn der Sensor direkt über einen USB-zu-RS485-Dongle am PC angeschlossen ist (Standard: 9600 Baud, Adresse 1, Register `0x0101`).
    - **Arduino Serial Monitor (ASCII):** Wenn ein Arduino am PC hängt, der den DFRobot-Beispielcode ausführt und Zeilen wie `Distance = 450 mm` sendet.
 
 ---
@@ -42,7 +42,7 @@ Einfach die Datei **`start_tester.bat`** doppelklicken.
 
 | Parameter | Standardwert |
 | :--- | :--- |
-| **Baudrate** | `115200` bps (8 Datenbits, 1 Stoppbit, keine Parität) |
+| **Baudrate** | `9600` bps (8 Datenbits, 1 Stoppbit, keine Parität) |
 | **Modbus-Slave-ID** | `1` (0x01) |
 | **Register 0x0101 (257 dez)** | Echtzeit-Distanz in mm (15–140 ms Ansprechzeit) |
 | **Register 0x0100 (256 dez)** | Verarbeitete/gefilterte Distanz in mm (190–750 ms) |
