@@ -2,7 +2,7 @@
 This script reads distance values from an STM32 serial port and plots them live in a scrolling matplotlib graph.
 
 ## Usage
-Double-click `start.bat` to start the project.
+Double-click `start_monitor.bat` to start the project.
 
 On the first run, it will:
 - create a virtual environment in `.venv`
