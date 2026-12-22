@@ -1,0 +1,591 @@
+2026-12-15 17:52:53,837 [INFO] Activator:176 - 
+
+
+2026-12-15 17:52:53,838 [INFO] Activator:177 - !SESSION log4j initialized
+2026-12-15 17:52:56,591 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-15 17:52:57,946 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-12-15 17:52:57,960 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-12-15 17:52:57,960 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-12-15 17:52:57,961 [WARN] ApiDb:259 - Overriding images path with different value:  => C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-12-15 17:52:57,968 [INFO] ApiDb:250 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:57,969 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:57,971 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-15 17:52:58,075 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-12-15 17:52:58,169 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-12-15 17:52:58,170 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-12-15 17:52:58,170 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-12-15 17:52:58,170 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,170 [INFO] ApiDb:250 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:58,170 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,171 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:58,171 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,171 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,171 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-15 17:52:58,284 [INFO] MainPanel:274 - HeapMemory: 268435456
+2026-12-15 17:52:58,386 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/mcu/
+2026-12-15 17:52:58,387 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/boardmanager/
+2026-12-15 17:52:58,387 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\/plugins/mcufinder/images/
+2026-12-15 17:52:58,387 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,387 [INFO] ApiDb:250 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:58,387 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,387 [INFO] DbMcusAds:125 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-15 17:52:58,387 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,388 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Aaron\.stmcufinder\plugins\mcufinder/ => C:\Users\Aaron\.stmcufinder\plugins\mcufinder
+2026-12-15 17:52:58,388 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\Aaron\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-15 17:52:58,407 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-12-15 17:52:58,408 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2026-12-15 17:52:58,409 [INFO] PluginManage:310 - Check plugin analytics
+2026-12-15 17:52:58,569 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: 
+2026-12-15 17:52:58,569 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: NimaLTD.I-CUBE-WS28XX.3.0.1
+2026-12-15 17:52:58,569 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: FW.G4.1.6.0,FW.G0.1.6.0
+2026-12-15 17:52:58,573 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-12-15 17:52:58,574 [INFO] PluginManage:310 - Check plugin cadmodel
+2026-12-15 17:52:58,579 [INFO] CADModel:105 - Init CAD model plugin
+2026-12-15 17:52:58,580 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2026-12-15 17:52:58,580 [INFO] PluginManage:310 - Check plugin clock
+2026-12-15 17:52:58,592 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2026-12-15 17:52:58,592 [INFO] PluginManage:310 - Check plugin ddr
+2026-12-15 17:52:58,596 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-12-15 17:52:58,596 [INFO] PluginManage:310 - Check plugin filemanager
+2026-12-15 17:52:58,753 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-12-15 17:52:58,753 [INFO] PluginManage:310 - Check plugin ipmanager
+2026-12-15 17:52:58,762 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-12-15 17:52:58,762 [INFO] PluginManage:310 - Check plugin lpbam
+2026-12-15 17:52:58,770 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2026-12-15 17:52:58,770 [INFO] PluginManage:310 - Check plugin memorymap
+2026-12-15 17:52:58,782 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2026-12-15 17:52:58,782 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2026-12-15 17:52:58,789 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-12-15 17:52:58,789 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2026-12-15 17:52:58,852 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2026-12-15 17:52:58,947 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-12-15 17:52:58,947 [INFO] PluginManage:310 - Check plugin power
+2026-12-15 17:52:58,954 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2026-12-15 17:52:58,954 [INFO] PluginManage:310 - Check plugin projectmanager
+2026-12-15 17:52:58,966 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2026-12-15 17:52:58,966 [INFO] PluginManage:310 - Check plugin rif
+2026-12-15 17:52:58,974 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2026-12-15 17:52:58,974 [INFO] PluginManage:310 - Check plugin thirdparty
+2026-12-15 17:52:59,086 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-12-15 17:52:59,086 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2026-12-15 17:52:59,087 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2026-12-15 17:52:59,087 [INFO] PluginManage:310 - Check plugin tools
+2026-12-15 17:52:59,087 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2026-12-15 17:52:59,090 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2026-12-15 17:52:59,090 [INFO] PluginManage:310 - Check plugin tutovideos
+2026-12-15 17:52:59,233 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-12-15 17:52:59,233 [INFO] PluginManage:310 - Check plugin updater
+2026-12-15 17:52:59,250 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2026-12-15 17:52:59,250 [INFO] PluginManage:310 - Check plugin userauth
+2026-12-15 17:52:59,253 [INFO] UserAuth:118 - Init User Auth plugin
+2026-12-15 17:52:59,255 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2026-12-15 17:52:59,255 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2026-12-15 17:52:59,434 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-12-15 17:52:59,512 [INFO] CADModel:165 - CPN selected for project level
+2026-12-15 17:52:59,512 [INFO] CADModel:114 - Register for checkConnection events
+2026-12-15 17:52:59,525 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,525 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2026-12-15 17:52:59,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,528 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2026-12-15 17:52:59,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,531 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2026-12-15 17:52:59,532 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,532 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2026-12-15 17:52:59,534 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,534 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2026-12-15 17:52:59,537 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,537 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2026-12-15 17:52:59,539 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,539 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2026-12-15 17:52:59,542 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,543 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2026-12-15 17:52:59,545 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,545 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2026-12-15 17:52:59,547 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,548 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2026-12-15 17:52:59,549 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,549 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2026-12-15 17:52:59,552 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,552 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2026-12-15 17:52:59,556 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,556 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2026-12-15 17:52:59,558 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,558 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2026-12-15 17:52:59,560 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,560 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2026-12-15 17:52:59,563 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,563 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2026-12-15 17:52:59,566 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,566 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2026-12-15 17:52:59,568 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,568 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2026-12-15 17:52:59,570 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,570 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2026-12-15 17:52:59,572 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,572 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2026-12-15 17:52:59,574 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,574 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2026-12-15 17:52:59,576 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,576 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2026-12-15 17:52:59,579 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,579 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2026-12-15 17:52:59,584 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,584 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2026-12-15 17:52:59,587 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,588 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2026-12-15 17:52:59,589 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,589 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2026-12-15 17:52:59,593 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,593 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2026-12-15 17:52:59,596 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,596 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2026-12-15 17:52:59,598 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,598 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2026-12-15 17:52:59,600 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,600 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2026-12-15 17:52:59,603 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,603 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2026-12-15 17:52:59,607 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,608 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2026-12-15 17:52:59,610 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,610 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2026-12-15 17:52:59,612 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,612 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2026-12-15 17:52:59,615 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,615 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2026-12-15 17:52:59,617 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,617 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2026-12-15 17:52:59,619 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,619 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2026-12-15 17:52:59,623 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,623 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2026-12-15 17:52:59,625 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,625 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2026-12-15 17:52:59,627 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,627 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2026-12-15 17:52:59,628 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,629 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2026-12-15 17:52:59,630 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,630 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2026-12-15 17:52:59,632 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,632 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2026-12-15 17:52:59,633 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,634 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2026-12-15 17:52:59,636 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,636 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2026-12-15 17:52:59,638 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-12-15 17:52:59,638 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2026-12-15 17:52:59,765 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:52:59,799 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-12-15 17:52:59,808 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-12-15 17:52:59,816 [INFO] CADModel:165 - CPN selected for project level
+2026-12-15 17:52:59,816 [INFO] CADModel:114 - Register for checkConnection events
+2026-12-15 17:52:59,816 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:52:59,816 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-12-15 17:52:59,923 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:52:59,924 [INFO] CADModel:165 - CPN selected for project level
+2026-12-15 17:52:59,924 [INFO] CADModel:114 - Register for checkConnection events
+2026-12-15 17:52:59,924 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:52:59,924 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-12-15 17:52:59,926 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,029 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,032 [INFO] DbMcusAds:53 - JSON generation date=Fri Nov 06 15:26:43 CET 2026 (1793975203592)
+2026-12-15 17:53:00,032 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,063 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-12-15 17:53:00,144 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,145 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,145 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,145 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-12-15 17:53:00,146 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-12-15 17:53:00,187 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2026-12-15 17:53:00,188 [INFO] Updater:1134 - Updater Version found : 6.15.0
+2026-12-15 17:53:00,201 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659
+2026-12-15 17:53:00,500 [INFO] MainUpdater:2872 - connection check result : 10
+2026-12-15 17:53:00,502 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2026-12-15 17:53:00,502 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-12-15 17:53:00,509 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-12-15 17:53:00,511 [INFO] UserAuth:487 - Internet connection configuration mode: 1
+2026-12-15 17:53:00,551 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2026-12-15 17:53:00,690 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2026-12-15 17:53:01,219 [INFO] WebApp:169 - Instantiating new browser for Auth
+2026-12-15 17:53:01,821 [INFO] WebApp:463 - Apply proxy settings
+2026-12-15 17:53:01,822 [INFO] WebApp:548 - Chromium requires no authentication
+2026-12-15 17:53:01,830 [INFO] WebApp:491 - Direct internet connection detected
+2026-12-15 17:53:01,849 [INFO] WebApp:900 - Register for checkConnection events
+2026-12-15 17:53:01,849 [INFO] WebApp:463 - Apply proxy settings
+2026-12-15 17:53:01,849 [INFO] WebApp:548 - Chromium requires no authentication
+2026-12-15 17:53:01,850 [INFO] WebApp:491 - Direct internet connection detected
+2026-12-15 17:53:01,984 [INFO] WebApp:225 - Starting web application
+2026-12-15 17:53:01,984 [INFO] WebApp:593 - Web application path used C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\db\plugins\mcufinder\reactClient1\index.html
+2026-12-15 17:53:02,047 [INFO] UserAuth:487 - Internet connection configuration mode: 1
+2026-12-15 17:53:02,143 [INFO] WebApp:191 - Connection restablished
+2026-12-15 17:53:02,159 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:02,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:02,471 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.5.0
+2026-12-15 17:53:02,484 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.3
+2026-12-15 17:53:02,489 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2026-12-15 17:53:02,496 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-SMBUS.2.1.1.pdsc: PDSC version is not supported
+2026-12-15 17:53:02,499 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-WBA.1.2.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:02,513 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2026-12-15 17:53:02,522 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-FREERTOS.1.6.0
+2026-12-15 17:53:02,527 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENV1.5.1.0
+2026-12-15 17:53:02,544 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.3.0
+2026-12-15 17:53:02,554 [WARN] PackLoader:240 - Cannot read IP mode file for NimaLTD.I-CUBE-WS28XX.3.0.1
+2026-12-15 17:53:02,633 [WARN] PackLoader:240 - Cannot read IP mode file for WES.I-CUBE-Cesium.1.4.0
+2026-12-15 17:53:02,641 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2026-12-15 17:53:02,653 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.1
+2026-12-15 17:53:02,659 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.5.0
+2026-12-15 17:53:02,663 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.9.1
+2026-12-15 17:53:02,668 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2026-12-15 17:53:02,678 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.1.0
+2026-12-15 17:53:02,688 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2026-12-15 17:53:02,692 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-WBA.1.1.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:02,697 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.9.4
+2026-12-15 17:53:02,700 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\Cesanta.I-CUBE-Mongoose.7.23.3.pdsc: PDSC version is not supported
+2026-12-15 17:53:02,707 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STBOX1.2.1.0
+2026-12-15 17:53:02,713 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2026-12-15 17:53:02,718 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-FLIGHT1.5.1.0
+2026-12-15 17:53:02,727 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-15 17:53:02,728 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-15 17:53:02,728 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-15 17:53:02,729 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-15 17:53:02,730 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-15 17:53:02,732 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2026-12-15 17:53:02,737 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2026-12-15 17:53:02,776 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.8.0
+2026-12-15 17:53:02,787 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2026-12-15 17:53:02,794 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2026-12-15 17:53:02,800 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2026-12-15 17:53:02,808 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2026-12-15 17:53:02,814 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.1.0
+2026-12-15 17:53:02,823 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2026-12-15 17:53:02,829 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2026-12-15 17:53:02,837 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2026-12-15 17:53:02,843 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2026-12-15 17:53:02,854 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.6.0
+2026-12-15 17:53:02,862 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2026-12-15 17:53:02,867 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2026-12-15 17:53:02,873 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2026-12-15 17:53:02,879 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2026-12-15 17:53:02,884 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.21.7
+2026-12-15 17:53:02,890 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.2.0
+2026-12-15 17:53:02,895 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.1
+2026-12-15 17:53:02,914 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.12.1.0
+2026-12-15 17:53:02,976 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2026-12-15 17:53:03,022 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.2.0.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:03,028 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC13.1.0.0
+2026-12-15 17:53:03,032 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2026-12-15 17:53:03,041 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2026-12-15 17:53:03,046 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2026-12-15 17:53:03,053 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-IPS.3.2.0
+2026-12-15 17:53:03,060 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_TT-BIDIR.2.1.1
+2026-12-15 17:53:03,063 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.3.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:03,068 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2026-12-15 17:53:03,081 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2026-12-15 17:53:03,088 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.27.0
+2026-12-15 17:53:03,094 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.5.0
+2026-12-15 17:53:03,098 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_VIENNA.1.2.0
+2026-12-15 17:53:03,122 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.13.0.0
+2026-12-15 17:53:03,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:03,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:03,166 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_3PH2L-BIDIR.1.1.1
+2026-12-15 17:53:03,173 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.3.0.0
+2026-12-15 17:53:03,179 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.3.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:03,183 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.1
+2026-12-15 17:53:03,188 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DPower.1.3.0
+2026-12-15 17:53:03,199 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-15 17:53:03,200 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2026-12-15 17:53:03,200 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-15 17:53:03,200 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-15 17:53:03,201 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-15 17:53:03,219 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.13.1.0
+2026-12-15 17:53:03,265 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2026-12-15 17:53:03,272 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.1.0
+2026-12-15 17:53:03,281 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,281 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,282 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2026-12-15 17:53:03,283 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,283 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,283 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,283 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,283 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-15 17:53:03,288 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2026-12-15 17:53:03,301 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-12-15 17:53:03,301 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-12-15 17:53:03,301 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-12-15 17:53:03,306 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.2.0.0
+2026-12-15 17:53:03,312 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2026-12-15 17:53:03,322 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2026-12-15 17:53:03,328 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2026-12-15 17:53:03,333 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2026-12-15 17:53:03,338 [ERROR] Engine:466 - C:\Users\Aaron\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.2.0.pdsc: PDSC version is not supported
+2026-12-15 17:53:03,341 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2026-12-15 17:53:03,347 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2026-12-15 17:53:03,351 [INFO] ThirdParty:978 - Integrity check success = true
+2026-12-15 17:53:03,351 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2026-12-15 17:53:03,351 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2026-12-15 17:53:04,131 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:04,131 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:05,122 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:05,122 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:06,129 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:06,130 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:07,132 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:07,132 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:08,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:08,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:09,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:09,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:10,136 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:10,136 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:11,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:11,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:12,127 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:12,127 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:13,130 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:13,131 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:14,127 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:14,127 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:15,144 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:15,144 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:16,184 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:16,184 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:17,145 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:17,146 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:18,120 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:18,120 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:19,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:19,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:20,159 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:20,159 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:21,232 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:21,233 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:22,146 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:22,146 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:23,728 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:23,728 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:24,194 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:24,199 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:25,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:25,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:26,146 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:26,146 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:27,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:27,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:28,173 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:28,173 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:29,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:29,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:30,143 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:30,143 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:31,172 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:31,172 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:32,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:32,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:33,138 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:33,138 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:34,131 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:34,131 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:35,134 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:35,134 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:36,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:36,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:37,196 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:37,197 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:38,137 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:38,137 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:39,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:39,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:40,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:40,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:41,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:41,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:42,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:42,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:43,140 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:43,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:44,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:44,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:45,128 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:45,128 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:46,171 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:46,172 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:47,393 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:47,393 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:48,191 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:48,191 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:49,151 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:49,152 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:50,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:50,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:51,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:51,177 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:52,267 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:52,268 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:53,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:53,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:54,161 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:54,164 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:55,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:55,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:56,173 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:56,174 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:57,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:57,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:58,143 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:58,143 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:53:59,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:53:59,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:00,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:00,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:01,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:01,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:02,199 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:02,199 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:03,147 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:03,147 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:04,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:04,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:05,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:05,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:06,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:06,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:07,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:07,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:08,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:08,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:09,248 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:09,250 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:10,156 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:10,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:11,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:11,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:12,196 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:12,197 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:13,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:13,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:14,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:14,161 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:15,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:15,150 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:16,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:16,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:17,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:17,148 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:18,181 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:18,182 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:19,308 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:19,310 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:20,304 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:20,304 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:21,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:21,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:22,207 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:22,208 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:23,167 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:23,168 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:24,170 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:24,171 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:25,165 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:25,165 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:26,162 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:26,162 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:27,164 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:27,164 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:28,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:28,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:29,199 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:29,200 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:30,775 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:30,775 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:31,165 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:31,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:32,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:32,350 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:33,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:33,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:34,167 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:34,167 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:35,222 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:35,223 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:36,170 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:36,170 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:37,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:37,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:38,177 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:38,178 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:39,161 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:39,161 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:40,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:40,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:41,219 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:41,219 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:42,162 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:42,162 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:43,144 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:43,144 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:44,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:44,156 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:45,764 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:45,764 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:46,271 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:46,272 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:47,216 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:47,223 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:48,158 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:48,159 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:49,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:49,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:50,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:50,157 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:51,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:51,169 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:52,171 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:52,172 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:53,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:53,155 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:54,168 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:54,168 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:55,182 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:55,182 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:56,170 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:56,171 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:57,153 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:57,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:58,177 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:58,177 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:54:59,160 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:54:59,161 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:00,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:00,149 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:01,201 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:01,202 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:02,179 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:02,179 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:03,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:03,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:04,165 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:04,166 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:05,163 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:05,164 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:06,147 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:06,147 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:07,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:07,154 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:08,172 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:08,173 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:09,175 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:09,176 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:10,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:10,141 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:11,124 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:11,124 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:12,136 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:12,136 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:13,170 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:13,171 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:14,151 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:14,151 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:15,140 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-12-15 17:55:15,140 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-15 17:55:15,326 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
